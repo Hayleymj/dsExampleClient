@@ -1,0 +1,26 @@
+Package: dsExampleClient
+Title: An example of DataSHIELD Client-Side package
+Version: 0.0.0.9000
+Authors@R: 
+    person("Hayley", "Jones", , "hayley.jones3@liverpool.ac.uk", role = c("aut", "cre"))
+Description: Retrieves the number of columns in a dataset and provides a motivational message. 
+  Based on a tutorial from the DataSHIELD development Wiki.
+  A complete DataSHIELD client-side package containing one exported function as an example of how to create a DataSHIELD package.
+License: LGPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Additional_repositories: https://cran.obiba.org/
+Imports:
+    DSI,
+    cli,
+    methods
+Suggests: 
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0), 
+    DSLite, 
+    devtools, 
+    dsBase
+Config/testthat/edition: 3
+VignetteBuilder: knitr
